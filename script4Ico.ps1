@@ -1,9 +1,10 @@
 # =========================================================================
 # CONFIGURATION
+# Script's Tuned polling interval keeps CPU, RAM, and battery usage negligible while running quietly in the background.
 # =========================================================================
-$WatchFolder = "C:\Users\adity\Working_project"
-$IconsFolder = "C:\Users\adity\Working_project\PureIconManagement\icons"
-$StateFile   = "C:\Users\adity\Working_project\PureIconManagement\icons\icon_index.txt"
+$WatchFolder = "[Place your Main Folder path]"
+$IconsFolder = "Icons folder"
+$StateFile   = "C\....icon_index.txt"
 # =========================================================================
 
 $ScriptDir = if ($PSScriptRoot) { $PSScriptRoot } else { Split-Path -Parent $MyInvocation.MyCommand.Path }
