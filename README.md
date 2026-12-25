@@ -17,9 +17,28 @@ A lightweight Windows automation utility that replaces default yellow project fo
 - `icon_index.txt` — Tracks the last assigned icon index so new folders rotate cleanly.
 
 ## Quick Setup
-1. Place your `.ico` files inside the `icons/` folder.
-2. Update the target directory path inside `script4Ico.ps1` (for example, your `Working_project` folder).
-3. Run the launcher script—or add its shortcut to Windows Startup (`shell:startup`) to keep it running silently in the background.
+
+1. **Clone or Download the Repo**
+   Download this repository as a ZIP (and extract it) or clone it to a permanent location on your PC—for example:
+   `C:\PureIconManagement\`
+
+2. **Add Your Custom Icons**
+   Drop your `.ico` files into the `icons/` folder.
+   > **Note:** Windows requires `.ico` format for folder icons (standard `.png` or `.jpg` files will not work).
+
+3. **Initialize the Index Tracker**
+   Make sure `icon_index.txt` is in the main folder and contains `0` on the first line so the script knows where to start assigning icons.
+
+4. **Update Your Paths in `script4Ico.ps1`**
+   Open `script4Ico.ps1` in any editor (like VS Code or Notepad) and replace the example paths with your own:
+   - **Target folder:** The directory you want to watch (e.g., `C:\Users\YourName\Working_project`).
+   - **Icons folder:** The path to your `icons/` directory.
+   - **Index file:** The path to your `icon_index.txt` file.
+
+5. **Run a Quick Test**
+   Open PowerShell inside your `PureIconManagement` folder and run:
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File .\script4Ico.ps1
 
 ## Requirements
 - Windows 10 / 11
