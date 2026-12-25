@@ -1,7 +1,7 @@
 # Funny_Icons
 How to assign custom icon to folder automatically!
-# PureIconManagement
 
+# Icon_Management
 A lightweight Windows automation utility that replaces default yellow project folders with custom developer-themed `.ico` icons automatically.
 
 ## How It Works
